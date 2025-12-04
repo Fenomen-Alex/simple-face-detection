@@ -1,5 +1,7 @@
 # FaceFlow AI - Simple Face Detection (Browser)
 
+[Demo](https://fenomen-alex.github.io/simple-face-detection/)
+
 FaceFlow AI is a lightweight, privacy-first face detection demo that runs entirely in your browser. It uses TensorFlow.js and the BlazeFace model to detect faces from your webcam or from uploaded images. No data leaves your device — registered faces are stored locally in your browser.
 
 ## Features
